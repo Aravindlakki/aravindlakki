@@ -1,7 +1,7 @@
 <div align="center">
 
 ```
-█████╗ ██████╗  █████╗ ██╗   ██╗██╗███╗   ██╗██████╗
+ █████╗ ██████╗  █████╗ ██╗   ██╗██╗███╗   ██╗██████╗
 ██╔══██╗██╔══██╗██╔══██╗██║   ██║██║████╗  ██║██╔══██╗
 ███████║██████╔╝███████║██║   ██║██║██╔██╗ ██║██║  ██║
 ██╔══██║██╔══██╗██╔══██║╚██╗ ██╔╝██║██║╚██╗██║██║  ██║
@@ -15,7 +15,7 @@
 *Building AI-Powered Solutions for Real-World Problems*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/lakki-aravind-reddy-562841278)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aravindlakki)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Aravindlakki)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@gmail.com)
 
 </div>
@@ -85,11 +85,15 @@ aravind = {
 
 <div align="center">
 
-![Aravind's GitHub Stats](https://github-readme-stats.vercel.app/api?username=aravindlakki&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+<img src="https://github-readme-stats.vercel.app/api?username=Aravindlakki&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats" />
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aravindlakki&layout=compact&theme=tokyonight&hide_border=true)
+<br/>
 
-![GitHub Streak](https://streak-stats.demolab.com?user=aravindlakki&theme=tokyonight&hide_border=true)
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aravindlakki&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Aravindlakki&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
@@ -117,9 +121,9 @@ I'm always open to interesting conversations, collaboration, and new opportuniti
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/lakki-aravind-reddy-562841278)
-[![Email Me](https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aravindaravind3953@gmail.com)
+[![Email Me](https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@gmail.com)
 
-![Profile Views](https://komarev.com/ghpvc/?username=aravindlakki&color=blueviolet&style=flat-square&label=Profile+Views)
+![Profile Views](https://komarev.com/ghpvc/?username=Aravindlakki&color=blueviolet&style=flat-square&label=Profile+Views)
 
 </div>
 
@@ -128,4 +132,3 @@ I'm always open to interesting conversations, collaboration, and new opportuniti
 <div align="center">
   <sub>⭐ If you find my work interesting, consider starring my repos!</sub>
 </div>
-
